@@ -1,6 +1,7 @@
 import React from "react"
 import type { Metadata, Viewport } from "next"
 import { Roboto, Montserrat } from "next/font/google"
+import { Analytics } from "@vercel/analytics/next"
 import { AppProviders } from "@/components/app-providers"
 import { Navbar } from "@/components/navbar"
 import { Footer } from "@/components/footer"
@@ -69,6 +70,7 @@ export default function RootLayout({
           <main>{children}</main>
           <Footer />
         </AppProviders>
+        <Analytics />
       </body>
     </html>
   )
